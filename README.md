@@ -20,12 +20,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:1a1a00,100:5c4a00"/>
 </p>
 
-<h3 align="center">Projects</h3>
 
-<p align="center">
-  <a href="https://github.com/facepunchh/Discord-XP-farmer">Discord XP Farmer</a> ·
-  <a href="https://github.com/facepunchh/Discord-Reaction2User">Discord Reaction2User</a>
-</p>
 
 
 <p align="center">
